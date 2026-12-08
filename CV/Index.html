@@ -4,302 +4,218 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV</title>
-    <link rel="stylesheet" href="./style.css">
+    <title>Martin Stamenkovski | CV</title>
+    <meta name="description" content="CV of Martin Stamenkovski, Full Stack Developer (.NET, React, React Native, Next.js).">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
         integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
+    <link rel="stylesheet" href="./style.css?v=6">
+    <script src="./resume.js?v=6" defer></script>
 </head>
 
 <body>
-    <div class="container">
-        <div class="left_Side">
-            <div class="profileText">
-                <div class="imgBx">
-                    <img src="./img.jpg" alt="">
+    <div class="glow" aria-hidden="true"></div>
+
+    <nav class="toolbar">
+        <a class="tb-btn ghost" href="https://minnys265.netlify.app"><i class="fa-solid fa-arrow-left"></i> Portfolio</a>
+        <button class="tb-btn" type="button" id="printCv"><i class="fa-solid fa-download"></i> Save as PDF</button>
+    </nav>
+
+    <main class="sheet">
+        <aside class="side">
+            <div class="profile reveal">
+                <div class="photo">
+                    <span class="ring" aria-hidden="true"></span>
+                    <img src="./img.jpg" alt="Martin Stamenkovski">
                 </div>
-                <h2>Martin Stamenkovski <br><span>Full Stack Developer</span></h2>
+                <h1>Martin<br>Stamenkovski</h1>
+                <p class="role"><span class="prompt">&gt;</span> <span id="role">Full Stack Developer</span><span class="caret" aria-hidden="true"></span></p>
             </div>
 
-            <div class="contactInfo">
-                <h3 class="title">Contact Info:</h3>
-                <ul>
-                    <li>
-                        <span class="icon"><i class="fa-solid fa-envelope"></i></span>
-                        <a href="mailto:mstamenkovski27@gmail.com" class="text">mstamenkovski27@gmail.com</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa-brands fa-linkedin-in"></i></span>
-                        <a target="_blank" href="https://www.linkedin.com/in/martin-stamenkovski-7923a1259/"
-                            class="text">linkedin.com</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa-brands fa-github"></i></span>
-                        <a target="_blank" href="https://github.com/MinnyS420" class="text">minnys420.github.com</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa-solid fa-address-card"></i></span>
-                        <a target="_blank" href="https://minnys420.netlify.app" class="text">Portfolio</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa-brands fa-instagram"></i></span>
-                        <a target="_blank" href="https://www.instagram.com/m.stamenkovski.7/"
-                            class="text">instagram.com</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa-brands fa-discord"></i></span>
-                        <span class="text">CrazyPeople265</span>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa fa-phone" aria-hidden="true"></i></span>
-                        <a href="tel:+38977732865" class="text">+38977732865</a>
-                    </li>
-                    <li>
-                        <span class="icon"><i class="fa fa-map-marker" aria-hidden="true"></i></span>
-                        <span class="text">Macedonia</span>
-                    </li>
+            <section class="block reveal">
+                <h3 class="label">Contact</h3>
+                <ul class="contact">
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:martin-stamenkovski@hotmail.com">martin-stamenkovski@hotmail.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+38977732865">+389 77 732 865</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Macedonia</span></li>
+                    <li><i class="fa-solid fa-globe"></i><a target="_blank" rel="noreferrer" href="https://minnys265.netlify.app">minnys265.netlify.app</a></li>
+                    <li><i class="fa-brands fa-github"></i><a target="_blank" rel="noreferrer" href="https://github.com/MinnyS420">github.com/MinnyS420</a></li>
+                    <li><i class="fa-brands fa-linkedin-in"></i><a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/martin-stamenkovski-7923a1259/">LinkedIn</a></li>
+                    <li><i class="fa-brands fa-instagram"></i><a target="_blank" rel="noreferrer" href="https://www.instagram.com/m.stamenkovski.7/">m.stamenkovski.7</a></li>
+                    <li><i class="fa-brands fa-discord"></i><span>CrazyPeople265</span></li>
                 </ul>
-            </div>
-            <br>
-            <div class="about skills">
-                <h3 class="title">Skills</h3>
+            </section>
 
-                <div class="box">
-                    <h4>HMTL</h4>
-                    <div class="percent">
-                        <div style="width: 100%;"></div>
-                    </div>
+            <section class="block reveal">
+                <h3 class="label">Core skills</h3>
+                <div class="bars">
+                    <div class="bar"><h4>HTML</h4><div class="percent"><div class="fill" style="--w: 100%" data-percent="100"></div></div></div>
+                    <div class="bar"><h4>GitHub</h4><div class="percent"><div class="fill" style="--w: 90%" data-percent="90"></div></div></div>
+                    <div class="bar"><h4>C#</h4><div class="percent"><div class="fill" style="--w: 80%" data-percent="80"></div></div></div>
+                    <div class="bar"><h4>ASP.NET MVC</h4><div class="percent"><div class="fill" style="--w: 80%" data-percent="80"></div></div></div>
+                    <div class="bar"><h4>ASP.NET Core Web API</h4><div class="percent"><div class="fill" style="--w: 80%" data-percent="80"></div></div></div>
+                    <div class="bar"><h4>Cursor</h4><div class="percent"><div class="fill" style="--w: 75%" data-percent="75"></div></div></div>
+                    <div class="bar"><h4>Claude Code</h4><div class="percent"><div class="fill" style="--w: 75%" data-percent="75"></div></div></div>
+                    <div class="bar"><h4>React</h4><div class="percent"><div class="fill" style="--w: 70%" data-percent="70"></div></div></div>
+                    <div class="bar"><h4>CSS</h4><div class="percent"><div class="fill" style="--w: 70%" data-percent="70"></div></div></div>
+                    <div class="bar"><h4>OOP</h4><div class="percent"><div class="fill" style="--w: 70%" data-percent="70"></div></div></div>
+                    <div class="bar"><h4>JavaScript</h4><div class="percent"><div class="fill" style="--w: 65%" data-percent="65"></div></div></div>
+                    <div class="bar"><h4>TypeScript</h4><div class="percent"><div class="fill" style="--w: 65%" data-percent="65"></div></div></div>
+                    <div class="bar"><h4>jQuery</h4><div class="percent"><div class="fill" style="--w: 65%" data-percent="65"></div></div></div>
+                    <div class="bar"><h4>MS SQL Server</h4><div class="percent"><div class="fill" style="--w: 40%" data-percent="40"></div></div></div>
+                    <div class="bar"><h4>Angular</h4><div class="percent"><div class="fill" style="--w: 40%" data-percent="40"></div></div></div>
                 </div>
+            </section>
 
-                <div class="box">
-                    <h4>GitHub</h4>
-                    <div class="percent">
-                        <div style="width: 90%;"></div>
-                    </div>
+            <section class="block reveal">
+                <h3 class="label">Languages</h3>
+                <div class="bars">
+                    <div class="bar"><h4>Macedonian</h4><div class="percent"><div class="fill" style="--w: 100%" data-percent="100"></div></div></div>
+                    <div class="bar"><h4>English</h4><div class="percent"><div class="fill" style="--w: 80%" data-percent="80"></div></div></div>
+                    <div class="bar"><h4>Serbian</h4><div class="percent"><div class="fill" style="--w: 80%" data-percent="80"></div></div></div>
+                    <div class="bar"><h4>Croatian</h4><div class="percent"><div class="fill" style="--w: 60%" data-percent="60"></div></div></div>
+                    <div class="bar"><h4>Bosnian</h4><div class="percent"><div class="fill" style="--w: 50%" data-percent="50"></div></div></div>
+                    <div class="bar"><h4>Russian</h4><div class="percent"><div class="fill" style="--w: 10%" data-percent="10"></div></div></div>
                 </div>
+            </section>
+        </aside>
 
-                <div class="box">
-                    <h4>C&#35</h4>
-                    <div class="percent">
-                        <div style="width: 80%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>ASP.NET MVC</h4>
-                    <div class="percent">
-                        <div style="width: 80%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>ASP.NET Core <br> Web API</h4>
-                    <div class="percent">
-                        <div style="width: 80%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>CSS</h4>
-                    <div class="percent">
-                        <div style="width: 70%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>OOP</h4>
-                    <div class="percent">
-                        <div style="width: 70%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>JavaScript</h4>
-                    <div class="percent">
-                        <div style="width: 65%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>jQuery</h4>
-                    <div class="percent">
-                        <div style="width: 65%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>MS SQL Server</h4>
-                    <div class="percent">
-                        <div style="width: 40%;"></div>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <h4>Angular</h4>
-                    <div class="percent">
-                        <div style="width: 20%;"></div>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="contactInfo_language">
-                <h3 class="title">Languages:</h3>
-                <ul>
-                    <li>
-                        <span class="text">Macedonian</span>
-                        <span class="percent">
-                            <div style="width: 100%;"></div>
-                        </span>
-                    </li>
-
-                    <li>
-                        <span class="text">English</span>
-                        <span class="percent">
-                            <div style="width: 80%;"></div>
-                        </span>
-                    </li>
-
-                    </li>
-
-                    <li>
-                        <span class="text">Serbian</span>
-                        <span class="percent">
-                            <div style="width: 80%;"></div>
-                        </span>
-                    </li>
-
-                    <li>
-                        <span class="text">Croatian</span>
-                        <span class="percent">
-                            <div style="width: 60%;"></div>
-                        </span>
-                    </li>
-
-                    <li>
-                        <span class="text">Bosnian</span>
-                        <span class="percent">
-                            <div style="width: 50%;"></div>
-                        </span>
-                    </li>
-
-                    <li>
-                        <span class="text">Russian</span>
-                        <span class="percent">
-                            <div style="width: 10%;"></div>
-                        </span>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="right_Side">
-
-            <div class="about">
-                <h2 class="title2">About me</h2>
-
-                <p>
-                    Hey there! I'm a friendly and enthusiastic junior developer with a passion for web development.
-                    Let's connect and build something amazing together!
-                    <br><br>
-                    For contact you can find me on Viber, LinkedIn, E-Mail, Discord or Instagram
+        <div class="main">
+            <section class="block reveal">
+                <h2 class="heading"><span>01</span> About me</h2>
+                <p class="lead">
+                    Full Stack Developer building web and mobile apps end to end, from <b>.NET</b> APIs and
+                    databases to <b>React</b>, <b>Next.js</b> and <b>React Native</b> frontends.
+                    I use modern AI tools every day to plan, code and ship faster, and I enjoy turning
+                    complex problems into practical software for real customers.
                 </p>
-            </div>
-            <hr>
-            <div class="about">
-                <h2 class="title2">Experience</h2>
-                <div class="box">
-                    <div class="year_company">
-                        <h5>02/2022 - 11/2022</h5>
-                        <h5>Murat Wiring Systems</h5>
-                    </div>
-                    <div class="text">
-                        <h4>Previous job:</h4>
-                        <p>
-                            Production of installations for forklifts, buses and small appliances
-                            <br>
-                            <br>
-                            Press Operator: 1-2 months <br>
-                            Laboratory Logistics: 5 months <br>
-                            Responsibilities included evaluating and reviewing crimps
-                            Proficient in both machine operation and machine maintenance mechanics
-                        </p>
-                    </div>
-                </div>
-                <div class="box">
-                    <div class="year_company">
-                        <h5>02/2024 - current</h5>
-                        <h5>KAM Market <br> Ilinden</h5>
-                    </div>
-                    <div class="text">
-                        <h4>Current Job:</h4>
-                        <p>
-                            Preparer of goods
-                            <br>
-                        </p>
-                    </div>
-                </div>
-                <hr>
-                <h2 class="title2">Education</h2>
-                <div class="box">
-                    <div class="year_company">
-                        <h5>2016 - 2019</h5>
-                        <h5>SVEE - SOSU Ilinden</h5>
-                    </div>
-                    <div class="text">
-                        <h4>Electrician</h4>
-                        <p>
-                            Electrical technician for electronics and telecommunications
-                        </p>
-                    </div>
-                </div>
-                <div class="box">
-                    <div class="year_company">
-                        <h5>10/2022 - 11/2023</h5>
-                        <h5>Seavus Education <br> &#38 Development Center</h5>
-                    </div>
-                    <div class="text">
-                        <h4>Web Development</h4>
-                        <p>
-                            I have done several projects so far that I have learned.
-                            Main projects are written in C# console application, Web Api and MVC project.
-                            <br>
-                            You can check my projects site <a target="_blank"
-                                href="https://minnys420.netlify.app/#projects">here</a>.
-                        </p>
-                    </div>
-                </div>
+            </section>
 
-            </div>
-            <hr>
-            <div class="about hobbies">
-                <h2 class="title2">Hobbies</h2>
-                <ul>
-                    <li><i class="fa fa-gamepad" aria-hidden="true"></i> Gaming <i class="fa fa-gamepad"
-                            aria-hidden="true"></i></li>
-                    <p>
-                        Gaming forever, whether it's PC or mobile games, just as long as it's interesting, but a
-                        larger portion of my time is spent on PC gaming. It's fun, making new friends online,
-                        communication and funny moments :D <br>
-                        On the other side that's how i started with programming.
-                    </p>
-                    <li><i class="fa fa-motorcycle" aria-hidden="true"></i> Bikes <i class="fa fa-bicycle"
-                            aria-hidden="true"></i></li>
-                    <p>
-                        In my free time, on the opposite side of gaming, I enjoy cycling, walking, exploring, taking
-                        photos, with the possibility of reaching a motorcycle, on that topic, I'm the biggest fan.
-                    </p>
-                    <li><i class="fa fa-film" aria-hidden="true"></i> Boring days <i class="fa fa-ticket"
-                            aria-hidden="true"></i></li>
-                    <p>
-                        On boring days, I enjoy spending my time watching movies and series, including trailers, action
-                        films, and sometimes even cartoons (haha). <br>Feel free to ask for a movie recommendation!
-                    </p>
-                </ul>
-            </div>
+            <section class="block reveal">
+                <h2 class="heading"><span>02</span> Tech stack</h2>
+                <div class="stack">
+                    <div class="stack-row">
+                        <h5>Languages</h5>
+                        <ul class="chips">
+                            <li>C#</li><li>JavaScript</li><li>TypeScript</li><li class="new">Python</li><li class="new">C++</li><li>SQL</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row">
+                        <h5>Frontend &amp; mobile</h5>
+                        <ul class="chips">
+                            <li>React</li><li class="new">Next.js</li><li class="new">React Native</li><li>Expo</li><li>Angular</li><li>Tailwind CSS</li><li>SASS / SCSS</li><li>Bootstrap</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row">
+                        <h5>Backend &amp; data</h5>
+                        <ul class="chips">
+                            <li>.NET Core</li><li>ASP.NET MVC</li><li>Web API</li><li>Entity Framework</li><li>Node.js</li><li>MS SQL</li><li>PostgreSQL</li><li>Firebase</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row">
+                        <h5>AI tools</h5>
+                        <ul class="chips ai">
+                            <li>Claude Code</li><li>Cursor</li><li class="new">ChatGPT</li><li class="new">DeepSeek</li><li class="new">Gemini</li><li class="new">Higgsfield</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row">
+                        <h5>Tools</h5>
+                        <ul class="chips">
+                            <li>Git &amp; GitHub</li><li>Visual Studio</li><li>VS Code</li><li>Postman</li><li>Swagger</li><li>Netlify</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="block reveal">
+                <h2 class="heading"><span>03</span> Experience</h2>
+                <article class="item">
+                    <div class="when">2024 - Current<small>Freelance</small></div>
+                    <div class="what">
+                        <h4>Freelance Full Stack Developer</h4>
+                        <p>I build web and app projects for customers: full stack solutions with .NET, React,
+                            React Native, Web APIs and related tools, from first idea to deployment.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="block reveal">
+                <h2 class="heading"><span>04</span> Selected projects</h2>
+                <article class="item">
+                    <div class="when">2025 - Present</div>
+                    <div class="what">
+                        <h4><a target="_blank" rel="noreferrer" href="https://github.com/MinnyS420/cleaning-calendar-app">Cleaning Calendar (Moja Chistka)</a></h4>
+                        <p>Cross-platform app for a cleaning business: calendar jobs, customer locations, map pins,
+                            payments and auth for admins and workers.</p>
+                        <ul class="chips sm"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Firebase</li></ul>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="when">Sep 2025</div>
+                    <div class="what">
+                        <h4><a target="_blank" rel="noreferrer" href="https://weatherapp-2-0.netlify.app/">WeatherApp 2.0</a></h4>
+                        <p>Modern React weather app with live OpenWeatherMap data and a responsive layout.</p>
+                        <ul class="chips sm"><li>React</li><li>REST API</li></ul>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="when">Sep 2023</div>
+                    <div class="what">
+                        <h4><a target="_blank" rel="noreferrer" href="https://github.com/MinnyS420/Anuglar_NET_Project">PizzaApp (Angular + .NET)</a></h4>
+                        <p>Full-stack pizza ordering app: Angular frontend, .NET Core API, PostgreSQL, auth and
+                            order customization.</p>
+                        <ul class="chips sm"><li>Angular</li><li>.NET Core</li><li>PostgreSQL</li></ul>
+                    </div>
+                </article>
+                <p class="more">More projects: <a target="_blank" rel="noreferrer" href="https://minnys265.netlify.app/#projects">minnys265.netlify.app</a></p>
+            </section>
+
+            <section class="block reveal">
+                <h2 class="heading"><span>05</span> Education</h2>
+                <article class="item">
+                    <div class="when">Oct 2022 - Nov 2023<small>SEDC - Seavus Education &amp; Development Center</small></div>
+                    <div class="what">
+                        <h4>Full Stack Developer</h4>
+                        <p>Programming academy for Full Stack Developers. Projects in C# console apps, Web API
+                            and MVC.</p>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="when">Sep 2017 - Jul 2021<small>SOSU Ilinden</small></div>
+                    <div class="what">
+                        <h4>Electrical technician for electronics and telecommunications</h4>
+                        <p>Secondary municipal vocational school. Grade: 85.2</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="block reveal">
+                <h2 class="heading"><span>06</span> Hobbies</h2>
+                <div class="hobbies">
+                    <div class="hobby">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <h4>Gaming</h4>
+                        <p>PC and mobile games, making friends online and funny moments. It's how I started
+                            programming.</p>
+                    </div>
+                    <div class="hobby">
+                        <i class="fa-solid fa-motorcycle"></i>
+                        <h4>Bikes</h4>
+                        <p>Cycling, walking, exploring and taking photos. Motorcycles are my biggest passion.</p>
+                    </div>
+                    <div class="hobby">
+                        <i class="fa-solid fa-film"></i>
+                        <h4>Movies</h4>
+                        <p>Movies, series, trailers and sometimes cartoons. Ask me for a recommendation!</p>
+                    </div>
+                </div>
+            </section>
         </div>
-    </div>
+    </main>
 </body>
 
 </html>
